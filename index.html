@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Axel Juaneda — IC Design, RF Engineering &amp; Aerospace Systems | EPFL</title>
+  <meta
+    name="description"
+    content="Engineering portfolio of Axel Juaneda — MSc Electrical &amp; Electronic Engineering student at EPFL specializing in Analog/Digital/Mixed-Signal IC Design, Silicon Tapeout, RF &amp; Microwave Engineering, and Rocket Avionics &amp; GNC."
+  />
+  <meta property="og:title" content="Axel Juaneda — Engineering Portfolio (EPFL)" />
+  <meta
+    property="og:description"
+    content="Analog, Digital &amp; Mixed-Signal IC Design · Silicon Tapeout · RF/Microwave Engineering · Rocket Avionics &amp; GNC."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="Chipathon/tapeout.png" />
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230284c7'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%23ffffff'%3EAJ%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       NAVIGATION
+       ===================================================================== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Axel Juaneda Home">
+        <span class="brand-mark">AJ</span>
+        <span class="brand-text">
+          <span class="brand-name">Axel Juaneda</span>
+          <span class="brand-sub">EPFL · MSc EEE</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education-skills">Education &amp; Stack</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="icon-btn theme-btn"
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle dark or light theme"
+          title="Switch theme"
+        >
+          <!-- Sun icon -->
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Moon icon -->
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Get in Touch</a>
+
+        <button
+          class="icon-btn mobile-toggle"
+          id="mobile-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================================================================
+         HERO
+         =================================================================== -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>MSc Electrical &amp; Electronic Engineering @ EPFL · Lausanne</span>
+          </div>
+
+          <h1>
+            From <span class="text-gradient">Silicon Tapeout &amp; RF</span> to
+            Rocket Avionics &amp; GNC.
+          </h1>
+
+          <p class="hero-lead">
+            I’m <strong>Axel Juaneda</strong>, an Electrical &amp; Electronic Engineering MSc student at
+            <strong>EPFL</strong> specializing in <strong>analog, digital &amp; mixed-signal IC design</strong>,
+            <strong>RF/microwave engineering</strong>, and <strong>embedded flight systems</strong>. Over 4+ years at the
+            <a href="https://epflrocketteam.ch/" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline; text-underline-offset: 3px;">EPFL Rocket Team</a>,
+            I served as <strong>Chief Technical Officer (CTO)</strong> and led avionics &amp; NMPC guidance for a liquid-propulsion VTVL hopper.
+          </p>
+
+          <div class="hero-cta">
+            <a href="https://www.linkedin.com/in/axel-juaneda/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:axel.juaneda@epfl.ch" class="btn btn-outline">
+              <span>axel.juaneda@epfl.ch</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Visual Showcase Mosaic -->
+        <div class="hero-mosaic">
+          <a href="#proj-chipathon" class="mosaic-card span-2">
+            <img
+              src="Chipathon/tapeout.png"
+              alt="GDSII physical layout of 8-bit Von Neumann CPU with 1 kB SRAM on IHP 130 nm CMOS"
+            />
+            <div class="mosaic-overlay">
+              <span class="mosaic-tag">IHP 130 nm Silicon Tapeout</span>
+              <span class="mosaic-title">8-bit Von Neumann CPU &amp; 1 kB On-Chip SRAM</span>
+            </div>
+          </a>
+
+          <a href="#proj-rocket" class="mosaic-card">
+            <img
+              src="RocketTeam/A3.jpg"
+              alt="EPFL Rocket Team liquid rocket engine static hot-fire plume"
+            />
+            <div class="mosaic-overlay">
+              <span class="mosaic-tag">CTO · Systems · GNC</span>
+              <span class="mosaic-title">EPFL Rocket Team</span>
+            </div>
+          </a>
+
+          <a href="#proj-antenna" class="mosaic-card">
+            <img
+              src="Antenna%20Design/prototype_photo.jpg"
+              alt="3 GHz circularly polarized microstrip patch antenna inside EPFL anechoic chamber"
+            />
+            <div class="mosaic-overlay">
+              <span class="mosaic-tag">RF &amp; Microwave</span>
+              <span class="mosaic-title">3 GHz CP Patch Antenna</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         FEATURED HARDWARE & SILICON CASE STUDIES
+         =================================================================== -->
+    <section class="section-alt" id="projects">
+      <div class="container">
+        <!-- Category Filter Pills -->
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by engineering domain">
+          <button class="filter-btn active" type="button" data-filter="all">All Projects (5)</button>
+          <button class="filter-btn" type="button" data-filter="ic">IC &amp; Silicon (2)</button>
+          <button class="filter-btn" type="button" data-filter="rf">RF &amp; Microwave (1)</button>
+          <button class="filter-btn" type="button" data-filter="aerospace">Aerospace &amp; GNC (2)</button>
+          <button class="filter-btn" type="button" data-filter="embedded">PCB &amp; Embedded (1)</button>
+        </div>
+
+        <div class="case-studies">
+          <!-- 1. EPFL Chipathon — 8-bit CPU Tapeout -->
+          <article class="case-card" id="proj-chipathon" data-categories="ic">
+            <div class="case-media">
+              <div
+                class="media-stage"
+                role="button"
+                tabindex="0"
+                aria-label="Zoom 8-bit CPU GDSII physical layout"
+                data-caption="Physical GDSII layout of the 8-bit Von Neumann CPU and central 1 kB SRAM macro prepared for fabrication on IHP 130 nm CMOS (EPFL Chipathon / Tiny Tapeout)."
+              >
+                <img
+                  src="Chipathon/tapeout.png"
+                  alt="GDSII physical layout of 8-bit CPU with 1 kB SRAM macro on IHP 130 nm CMOS"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="zoom-hint">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                  Inspect GDSII
+                </span>
+              </div>
+              <div class="media-footer">
+                <span class="media-caption">GDSII Layout · IHP 130 nm CMOS (1 kB SRAM + Datapath)</span>
+              </div>
+            </div>
+
+            <div class="case-body">
+              <div>
+                <div class="case-meta">
+                  <span class="domain-pill amber">Digital IC &amp; Silicon Tapeout</span>
+                  <span class="case-date">Feb 2026</span>
+                </div>
+                <h3 class="case-title">8-bit Von Neumann CPU — Silicon Tapeout</h3>
+                <p class="case-org">EPFL Chipathon / Tiny Tapeout · Lausanne, Switzerland</p>
+                <p class="case-desc">
+                  Co-designed (in a team of two) a compact 8-bit Von Neumann microprocessor from RTL architecture down to tapeout-ready GDSII physical implementation on open-source IHP 130 nm silicon.
+                </p>
+                <ul class="case-highlights">
+                  <li>Architected a custom minimal instruction set (ISA), control finite-state machine, and datapath in <strong>Verilog</strong> running at a <strong>50 MHz</strong> nominal clock frequency.</li>
+                  <li>Integrated <strong>1 kB of on-chip SRAM</strong> within unified program/data memory addressing and verified instruction execution across functional and gate-level testbenches.</li>
+                  <li>Completed synthesis, floorplanning, placement, routing, and DRC/LVS signoff checks for fabrication via <strong>Tiny Tapeout on IHP’s 130 nm CMOS</strong> process.</li>
+                </ul>
+              </div>
+
+              <div class="spec-strip">
+                <span class="spec-chip"><strong>Node:</strong> IHP 130 nm CMOS</span>
+                <span class="spec-chip"><strong>Clock:</strong> 50 MHz</span>
+                <span class="spec-chip"><strong>Memory:</strong> 1 kB SRAM</span>
+                <span class="spec-chip"><strong>HDL:</strong> Verilog</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. 3 GHz Circularly Polarized Printed Patch Antenna -->
+          <article class="case-card" id="proj-antenna" data-categories="rf">
+            <div class="case-media">
+              <div
+                class="media-stage"
+                role="button"
+                tabindex="0"
+                aria-label="Zoom 3 GHz Circularly Polarized Patch Antenna visual"
+                data-caption="Fabricated 3.0 GHz corner-truncated probe-fed microstrip patch antenna with annular capacitive matching slot and 2.0 mm foam-spaced cavity mounted in the EPFL anechoic chamber."
+              >
+                <img
+                  src="Antenna%20Design/prototype_photo.jpg"
+                  alt="Fabricated 3.0 GHz circularly polarized microstrip patch antenna mounted in EPFL anechoic chamber"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="zoom-hint">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                  Inspect
+                </span>
+              </div>
+              <div class="media-footer">
+                <span class="media-caption">Anechoic Chamber Prototype (EPFL)</span>
+                <div class="media-thumbs" role="group" aria-label="Switch antenna visuals">
+                  <button
+                    type="button"
+                    class="thumb-btn active"
+                    data-src="Antenna%20Design/prototype_photo.jpg"
+                    data-alt="Fabricated 3.0 GHz circularly polarized microstrip patch antenna mounted in EPFL anechoic chamber"
+                    data-short="Anechoic Chamber Prototype (EPFL)"
+                    data-caption="Fabricated 3.0 GHz corner-truncated probe-fed microstrip patch antenna with annular capacitive matching slot and 2.0 mm foam-spaced cavity mounted in the EPFL anechoic chamber."
+                    data-mode="photo"
+                  >
+                    1 · Prototype
+                  </button>
+                  <button
+                    type="button"
+                    class="thumb-btn"
+                    data-src="Antenna%20Design/single_feed_gain_3d.png"
+                    data-alt="3D radiation patterns at 3.000 GHz showing Total gain (8.2 dB), RHCP gain (-5.5 dB), and LHCP gain (8.2 dBic)"
+                    data-short="HFSS 3D Gain: 8.2 dBic LHCP vs -5.5 dBic RHCP"
+                    data-caption="Full-wave Ansys HFSS (PyAEDT) 3D radiation patterns at 3.000 GHz: Total gain (max 8.2 dBi), cross-pol RHCP gain (max -5.5 dBic), and co-pol LHCP gain (max 8.2 dBic)."
+                    data-mode="plot"
+                  >
+                    2 · 3D Gain Plot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="case-body">
+              <div>
+                <div class="case-meta">
+                  <span class="domain-pill">RF &amp; Microwave Engineering</span>
+                  <span class="case-date">EPFL</span>
+                </div>
+                <h3 class="case-title">3.0 GHz Circularly Polarized Printed Patch Antenna</h3>
+                <p class="case-org">Design, PyAEDT Full-Wave Comparison &amp; Anechoic Measurement · EPFL</p>
+                <p class="case-desc">
+                  Designed, simulated, fabricated, and characterized a high-efficiency 3.0 GHz circularly polarized (CP) microstrip patch antenna on low-cost 0.8 mm FR4 using a <strong>2.0 mm foam-spaced air/foam cavity</strong> to overcome severe thin-FR4 dielectric losses (&lt; 1 dBi unspaced).
+                </p>
+                <ul class="case-highlights">
+                  <li><strong>Automated EM Exploration:</strong> Scripted full-wave <strong>Ansys HFSS</strong> modeling in Python (<strong>PyAEDT</strong>) to systematically benchmark three CP architectures: a single-feed corner-truncated probe-fed patch with an annular capacitive matching slot, a dual-feed aperture-coupled patch with a 90° branch-line hybrid, and a rotated two-patch subarray.</li>
+                  <li><strong>Fabrication &amp; Simulated Performance:</strong> Generated the complete Gerber, drill, and assembly package for the single-feed design achieving <strong>8.2 dBic simulated LHCP gain</strong> and <strong>0.55 dB axial ratio</strong>.</li>
+                  <li><strong>Chamber Validation:</strong> Characterized via VNA and EPFL anechoic-chamber measurements, confirming clean circular polarization (<strong>1.41 dB measured axial ratio</strong>, <strong>~135°</strong> 3 dB AR beamwidth, <strong>~22 dB</strong> front-to-back ratio) alongside full-wave sensitivity sweeps to diagnose feed-region tolerances.</li>
+                </ul>
+              </div>
+
+              <div class="spec-strip">
+                <span class="spec-chip"><strong>Freq:</strong> 3.0 GHz (LHCP)</span>
+                <span class="spec-chip"><strong>Sim Gain:</strong> 8.2 dBic</span>
+                <span class="spec-chip"><strong>Meas. AR:</strong> 1.41 dB</span>
+                <span class="spec-chip"><strong>Tools:</strong> Ansys HFSS · PyAEDT · VNA</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. EPFL Rocket Team -->
+          <article class="case-card" id="proj-rocket" data-categories="aerospace">
+            <div class="case-media">
+              <div
+                class="media-stage"
+                role="button"
+                tabindex="0"
+                aria-label="Zoom EPFL Rocket Team visual"
+                data-caption="Integration and pad testing of the EPFL Rocket Team bi-liquid VTVL (Vertical Takeoff, Vertical Landing) hopper demonstrator."
+              >
+                <img
+                  src="RocketTeam/icarus.jpg"
+                  alt="EPFL Rocket Team engineers integrating the Icarus liquid-propulsion VTVL hopper on the test pad"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="zoom-hint">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                  Inspect
+                </span>
+              </div>
+              <div class="media-footer">
+                <span class="media-caption">Liquid-Propulsion VTVL Hopper Pad Integration</span>
+                <div class="media-thumbs" role="group" aria-label="Switch Rocket Team photos">
+                  <button
+                    type="button"
+                    class="thumb-btn active"
+                    data-src="RocketTeam/icarus.jpg"
+                    data-alt="EPFL Rocket Team engineers integrating the Icarus liquid-propulsion VTVL hopper on the test pad"
+                    data-short="Liquid-Propulsion VTVL Hopper Pad Integration"
+                    data-caption="Integration and pad testing of the EPFL Rocket Team bi-liquid VTVL (Vertical Takeoff, Vertical Landing) hopper demonstrator."
+                    data-mode="photo"
+                  >
+                    1 · VTVL Hopper
+                  </button>
+                  <button
+                    type="button"
+                    class="thumb-btn"
+                    data-src="RocketTeam/A3.jpg"
+                    data-alt="Static hot-fire test of EPFL Rocket Team liquid rocket engine"
+                    data-short="Liquid Engine Static Hot-Fire Campaign"
+                    data-caption="Static hot-fire test campaign at the EPFL Rocket Team propulsion testing facility."
+                    data-mode="photo"
+                  >
+                    2 · Engine Hot-Fire
+                  </button>
+                  <button
+                    type="button"
+                    class="thumb-btn"
+                    data-src="RocketTeam/ert.jpg"
+                    data-alt="EPFL Rocket Team 200+ member association in front of SwissTech Convention Center"
+                    data-short="200+ Member EPFL Rocket Team Association"
+                    data-caption="The 200+ member EPFL Rocket Team association at EPFL SwissTech Convention Center with competition launch vehicles."
+                    data-mode="photo"
+                  >
+                    3 · Full Team
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="case-body">
+              <div>
+                <div class="case-meta">
+                  <span class="domain-pill emerald">Aerospace · Systems · GNC</span>
+                  <span class="case-date">Sep 2023 – Jun 2026</span>
+                </div>
+                <h3 class="case-title">Chief Technical Officer, VTVL Systems &amp; GNC Engineer</h3>
+                <p class="case-org">
+                  <a href="https://epflrocketteam.ch/" target="_blank" rel="noopener noreferrer">EPFL Rocket Team ↗</a> · Lausanne, Switzerland
+                </p>
+                <p class="case-desc">
+                  Progressed from flight-control algorithm design to subsystem systems engineering and executive technical leadership across a <strong>200+ member</strong> student aerospace organization.
+                </p>
+                <ul class="case-highlights">
+                  <li><strong>Chief Technical Officer (Sep 2025 – Jun 2026):</strong> Directed technical strategy, formal design reviews (PDR, CDR), and Systems Engineers across two flagship programs: an iterative <strong>ETH/LOX liquid rocket for EuRoC (up to 30 km apogee)</strong> and a liquid-propulsion VTVL hopper.</li>
+                  <li><strong>Systems Engineer — VTVL Hopper (Jun 2024 – Sep 2025):</strong> Led development, integration, and validation of avionics and GNC subsystems for an ETH/N₂O hopper; conducted system-level hazard analyses and lifecycle risk mitigation.</li>
+                  <li><strong>GNC Engineer — Bi-Liquid VTVL Hopper (Sep 2023 – Sep 2024):</strong> Developed optimal trajectory guidance using <strong>Nonlinear Model Predictive Control (NMPC)</strong>, taking algorithms from MATLAB/Simulink robustness tuning to real-time <strong>C++</strong> flight-computer deployment.</li>
+                </ul>
+              </div>
+
+              <div class="spec-strip">
+                <span class="spec-chip"><strong>Programs:</strong> 30 km ETH/LOX &amp; VTVL</span>
+                <span class="spec-chip"><strong>Control:</strong> Real-Time C++ NMPC</span>
+                <span class="spec-chip"><strong>Scale:</strong> 200+ Members · PDR/CDR</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. EPFL AQUA Lab — TSMC 65 nm SAR ADC ASIC Testing (CTAO / PdB) -->
+          <article class="case-card" id="proj-aqua" data-categories="ic">
+            <div class="case-media">
+              <div
+                class="media-stage is-board"
+                role="button"
+                tabindex="0"
+                aria-label="Zoom FLARE / FADC2 65 nm SAR ADC characterization board"
+                data-caption="FLARE / FADC2 high-speed characterization motherboard and daughterboard carrying the custom TSMC 65 nm >1 GS/s Flash Time-Interleaved SAR ADC ASIC at EPFL AQUA Lab for CTAO."
+              >
+                <img
+                  src="PdB/board.jpeg"
+                  alt="FLARE EPFL AQUA FADC2 high-speed characterization PCB with SMA differential RF ports and TSMC 65 nm SAR ADC ASIC carrier"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="zoom-hint">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                  Inspect Board
+                </span>
+              </div>
+              <div class="media-footer">
+                <span class="media-caption">FLARE / FADC2 ASIC Characterization Board (EPFL AQUA)</span>
+              </div>
+            </div>
+
+            <div class="case-body">
+              <div>
+                <div class="case-meta">
+                  <span class="domain-pill amber">Mixed-Signal ASIC Characterization</span>
+                  <span class="case-date">Feb 2025 – Jul 2025</span>
+                </div>
+                <h3 class="case-title">&gt;1 GS/s TSMC 65 nm SAR ADC ASIC Testing (CTAO)</h3>
+                <p class="case-org">
+                  EPFL Advanced Quantum Architecture Lab (AQUA) · <a href="https://www.ctao.org/" target="_blank" rel="noopener noreferrer">CTAO ↗</a>
+                </p>
+                <p class="case-desc">
+                  Experimental silicon validation and high-speed mixed-signal bench characterization of a custom ultra-fast data-converter ASIC developed for next-generation gamma-ray astronomy readout.
+                </p>
+                <ul class="case-highlights">
+                  <li>Tested and characterized a custom <strong>65 nm TSMC Flash Time-Interleaved SAR ADC ASIC</strong> operating above <strong>1 GS/s</strong> at low power for the <strong>Cherenkov Telescope Array Observatory (CTAO)</strong>.</li>
+                  <li>Operated multi-rail low-noise analog/digital test hardware (<code>FLARE / FADC2</code> carrier &amp; motherboard with high-speed differential SMA I/O and LVDS readout).</li>
+                  <li>Contributed to experimental bench validation, high-speed data acquisition pipelines, and extraction of static and dynamic ADC performance metrics.</li>
+                </ul>
+              </div>
+
+              <div class="spec-strip">
+                <span class="spec-chip"><strong>Silicon:</strong> TSMC 65 nm ASIC</span>
+                <span class="spec-chip"><strong>Topology:</strong> Flash TI-SAR ADC</span>
+                <span class="spec-chip"><strong>Rate:</strong> &gt;1 GS/s</span>
+                <span class="spec-chip"><strong>Mission:</strong> CTAO Readout</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Sola Project — Autonomous Solar Aircraft Flight-Controller PCB -->
+          <article class="case-card" id="proj-sola" data-categories="embedded aerospace">
+            <div class="case-media">
+              <div
+                class="media-stage"
+                role="button"
+                tabindex="0"
+                aria-label="Zoom Sola custom STM32H7 SMD flight-controller PCB"
+                data-caption="Custom compact all-SMD flight-controller PCB designed for Project Sola, featuring an STM32H743 microcontroller, IMU, barometer, power regulation, USB-C, microSD logging, and peripheral connectors."
+              >
+                <img
+                  src="Sola/sola.jpg"
+                  alt="Custom all-SMD black PCB with STM32H743 microcontroller, microSD slot, USB-C and peripheral connectors for Sola solar aircraft"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="zoom-hint">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                  Inspect
+                </span>
+              </div>
+              <div class="media-footer">
+                <span class="media-caption">Custom All-SMD STM32H7 Flight Controller PCB</span>
+                <div class="media-thumbs" role="group" aria-label="Switch Sola photos">
+                  <button
+                    type="button"
+                    class="thumb-btn active"
+                    data-src="Sola/sola.jpg"
+                    data-alt="Custom all-SMD black PCB with STM32H743 microcontroller, microSD slot, USB-C and peripheral connectors for Sola solar aircraft"
+                    data-short="Custom All-SMD STM32H7 Flight Controller PCB"
+                    data-caption="Custom compact all-SMD flight-controller PCB designed for Project Sola, featuring an STM32H743 microcontroller, IMU, barometer, power regulation, USB-C, microSD logging, and peripheral connectors."
+                    data-mode="photo"
+                  >
+                    1 · Custom PCB
+                  </button>
+                  <button
+                    type="button"
+                    class="thumb-btn"
+                    data-src="Sola/sola.png"
+                    data-alt="Sola autonomous bio-composite solar aircraft gliding in flight"
+                    data-short="Sola Autonomous Bio-Composite Solar Aircraft in Flight"
+                    data-caption="The Sola autonomous bio-composite solar-powered aircraft during flight testing."
+                    data-mode="photo"
+                  >
+                    2 · Solar Aircraft
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="case-body">
+              <div>
+                <div class="case-meta">
+                  <span class="domain-pill emerald">PCB Design &amp; Embedded Avionics</span>
+                  <span class="case-date">Jul 2023 – Present</span>
+                </div>
+                <h3 class="case-title">Autonomous Bio-Composite Solar Aircraft Avionics PCB</h3>
+                <p class="case-org">
+                  <a href="https://www.projetsola.com/" target="_blank" rel="noopener noreferrer">Sola Project ↗</a> · Lausanne, Switzerland
+                </p>
+                <p class="case-desc">
+                  End-to-end schematic design, compact multi-layer layout, hand/reflow SMD assembly, and hardware bring-up of the primary flight-control board for an autonomous bio-composite solar glider.
+                </p>
+                <ul class="case-highlights">
+                  <li>Designed a mass- and footprint-optimized <strong>all-SMD PCB in KiCad</strong> centered around an <strong>STM32H7</strong> primary microcontroller.</li>
+                  <li>Integrated onboard <strong>power regulators</strong>, <strong>IMU</strong>, <strong>barometer</strong>, microSD flight-data logging, USB-C interface, and dedicated sensor/servo/telemetry buses.</li>
+                  <li>Assembled prototypes in-house and executed electrical bring-up, rail integrity verification, and flight-readiness validation.</li>
+                </ul>
+              </div>
+
+              <div class="spec-strip">
+                <span class="spec-chip"><strong>MCU:</strong> STM32H7 (ARM Cortex-M7)</span>
+                <span class="spec-chip"><strong>EDA:</strong> KiCad · All-SMD</span>
+                <span class="spec-chip"><strong>Sensors:</strong> IMU · Barometer · Power</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         EDUCATION, TECHNICAL STACK & LANGUAGES
+         =================================================================== -->
+    <section id="education-skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Academic Background &amp; Capabilities</p>
+            <h2 class="section-title">Education &amp; Technical Stack</h2>
+          </div>
+        </div>
+
+        <div class="edu-skills-grid">
+          <!-- Left: Education & Languages -->
+          <div class="panel-card">
+            <h3 class="panel-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+              <span>Education</span>
+            </h3>
+
+            <div class="edu-entry">
+              <h4 class="edu-degree">MSc in Electrical and Electronic Engineering</h4>
+              <p class="edu-school">École Polytechnique Fédérale de Lausanne (EPFL)</p>
+              <p class="edu-meta">Sep 2025 – Present · Lausanne, Switzerland · EQF Level 7</p>
+              <p class="edu-courses">
+                <strong>Focus &amp; Coursework:</strong> Analog, Digital &amp; Mixed-Signal Integrated Circuit Design, Microwave Engineering, Microwave Laboratory Measurements, Electromagnetic Compatibility (EMC), Metamaterials, Advanced Control Engineering (H₂ / H∞, Model Predictive Control, Optimal Control).
+              </p>
+            </div>
+
+            <div class="edu-entry">
+              <h4 class="edu-degree">BSc in Electrical and Electronic Engineering</h4>
+              <p class="edu-school">École Polytechnique Fédérale de Lausanne (EPFL)</p>
+              <p class="edu-meta">Sep 2022 – Aug 2025 · Lausanne, Switzerland · EQF Level 6</p>
+              <p class="edu-courses">
+                <strong>Coursework:</strong> Electronics &amp; Digital System Design, Embedded Systems Programming, FPGA Development, Telecommunication Systems, Signal Processing, Microcontrollers, Hardware/Software Integration.
+              </p>
+            </div>
+
+            <div class="lang-list" aria-label="Spoken languages">
+              <div class="lang-chip">
+                <span class="lang-name">French</span>
+                <span class="lang-level">Native</span>
+              </div>
+              <div class="lang-chip">
+                <span class="lang-name">English</span>
+                <span class="lang-level">C1 · Proficient</span>
+              </div>
+              <div class="lang-chip">
+                <span class="lang-name">Italian</span>
+                <span class="lang-level">B1 · Independent</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Technical Stack -->
+          <div class="panel-card">
+            <h3 class="panel-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="4" width="16" height="16" rx="2"/>
+                <rect x="9" y="9" width="6" height="6"/>
+                <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/>
+              </svg>
+              <span>Engineering &amp; EDA Stack</span>
+            </h3>
+
+            <div class="skills-stack">
+              <div class="skill-category">
+                <h4>IC Design, Silicon &amp; EDA</h4>
+                <div class="skill-tags">
+                  <span class="skill-tag">Cadence Virtuoso (Schematic, Layout, Post-Layout)</span>
+                  <span class="skill-tag">Synopsys DC Shell</span>
+                  <span class="skill-tag">Synopsys PrimeTime (STA)</span>
+                  <span class="skill-tag">Cadence Innovus (Floorplan &amp; P&amp;R)</span>
+                  <span class="skill-tag">UMC 65 nm / 180 nm</span>
+                  <span class="skill-tag">IHP 130 nm (Tiny Tapeout)</span>
+                  <span class="skill-tag">TSMC 65 nm ASIC Characterization</span>
+                </div>
+              </div>
+
+              <div class="skill-category">
+                <h4>RF, Test &amp; Optimal Control</h4>
+                <div class="skill-tags">
+                  <span class="skill-tag">Ansys HFSS &amp; PyAEDT</span>
+                  <span class="skill-tag">VNA &amp; Anechoic Chamber Measurements</span>
+                  <span class="skill-tag">High-Speed ASIC Bench Validation</span>
+                  <span class="skill-tag">EMC</span>
+                  <span class="skill-tag">MATLAB / Simulink</span>
+                  <span class="skill-tag">NMPC</span>
+                  <span class="skill-tag">H₂ / H∞ &amp; Optimal Control</span>
+                </div>
+              </div>
+
+              <div class="skill-category">
+                <h4>HDL, FPGA &amp; Hardware</h4>
+                <div class="skill-tags">
+                  <span class="skill-tag">Verilog</span>
+                  <span class="skill-tag">VHDL</span>
+                  <span class="skill-tag">Vivado &amp; Vivado HLS</span>
+                  <span class="skill-tag">FPGA HW/SW Co-Design</span>
+                  <span class="skill-tag">KiCad PCB Design &amp; SMD Assembly</span>
+                  <span class="skill-tag">STM32 &amp; Microcontrollers</span>
+                </div>
+              </div>
+
+              <div class="skill-category">
+                <h4>Software &amp; Systems Engineering</h4>
+                <div class="skill-tags">
+                  <span class="skill-tag">C++</span>
+                  <span class="skill-tag">C</span>
+                  <span class="skill-tag">Python</span>
+                  <span class="skill-tag">Systems Architecture &amp; V&amp;V</span>
+                  <span class="skill-tag">Design Reviews (PDR / CDR)</span>
+                  <span class="skill-tag">Hazard Analysis &amp; Risk Mitigation</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CONTACT
+         =================================================================== -->
+    <section class="section-alt" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-copy">
+            <p class="section-kicker">Get in Touch</p>
+            <h2>Interested in collaborating or discussing engineering roles?</h2>
+            <p>
+              Whether it involves analog/digital/mixed-signal IC design, RF &amp; microwave hardware, or aerospace avionics &amp; GNC — feel free to reach out via email or LinkedIn. Full CV available upon request.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:axel.juaneda@epfl.ch" class="btn btn-primary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              <span>axel.juaneda@epfl.ch</span>
+            </a>
+
+            <button
+              type="button"
+              class="btn btn-outline"
+              id="copy-email-btn"
+              data-email="axel.juaneda@epfl.ch"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <span>Copy Email</span>
+            </button>
+
+            <a
+              href="https://www.linkedin.com/in/axel-juaneda/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              <span>LinkedIn ↗</span>
+            </a>
+
+            <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite">
+              Copied to clipboard!
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Axel Juaneda · Lausanne, Switzerland (EU Citizen)</p>
+      <div class="footer-links">
+        <a href="mailto:axel.juaneda@epfl.ch">Email</a>
+        <a href="https://www.linkedin.com/in/axel-juaneda/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       LIGHTBOX MODAL FOR HIGH-RES HARDWARE / SILICON INSPECTION
+       ===================================================================== -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Full-resolution image viewer"
+  >
+    <button
+      type="button"
+      class="lightbox-close"
+      id="lightbox-close"
+      aria-label="Close image viewer"
+    >
+      ✕
+    </button>
+    <div class="lightbox-img-wrap" id="lightbox-wrap">
+      <img id="lightbox-img" src="" alt="" />
+    </div>
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
